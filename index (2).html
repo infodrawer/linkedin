@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InfoDrawer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F7F6F3;--paper-light:#FDFDFB;--paper-dim:#F0EFEB;--ink:#1E1E21;--ink-2:#4A4A52;--mute:#7A7A82;--line:#E3E2DD}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+  main{max-width:880px;margin:0 auto;padding:0 20px 32px}
+  .hero{margin-top:24px;border:1px solid var(--line);border-radius:18px;padding:24px 20px;background:linear-gradient(180deg,var(--paper-light),var(--paper-dim));box-shadow:0 14px 34px rgba(30,30,33,.06),0 1px 3px rgba(30,30,33,.04),inset 0 1px 0 rgba(253,253,251,.9)}
+  .display{font-weight:800;letter-spacing:-.03em;line-height:1.02;margin:0}
+  h1.display{font-size:clamp(2.5rem,7vw,4.5rem);max-width:700px}
+  .sub{margin:12px 0 0;max-width:620px;font-size:clamp(1.02rem,2.2vw,1.22rem);line-height:1.55;color:var(--ink-2)}
+  .slot{margin-top:20px;max-width:620px;text-align:left}
+  .slot.bottom{margin-top:16px}
+  section{margin-top:32px}
+  .big{font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.12;max-width:700px}
+  p.body{margin:16px 0 0;max-width:620px;font-size:16px;line-height:1.7;color:var(--ink-2)}
+  p.body+p.body{margin-top:12px}
+  .quotes{margin-top:24px;max-width:620px;border-left:1px solid var(--line);padding-left:20px}
+  .quotes p{margin:0;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.6}
+  .quotes p:last-child{border-bottom:0}
+  .dark{border:1px solid #3A3A41;border-radius:18px;padding:32px 20px;background:linear-gradient(180deg,#2A2A30,#1E1E21);box-shadow:0 18px 38px rgba(30,30,33,.16),inset 0 1px 0 rgba(255,255,255,.07)}
+  .dark p{margin:0;max-width:640px;color:var(--paper)}
+  .cta{border-top:1px solid var(--line);padding-top:24px}
+  footer{margin-top:32px;border-top:1px solid var(--line);padding-top:20px}
+  footer p{margin:0;max-width:680px;font-size:13px;line-height:1.65;color:var(--mute)}
+  /* Kit's form adds its own padding and empty header blocks, which shows up as a gap on mobile */
+  .slot .formkit-form{margin:0 auto!important;max-width:100%!important}
+  .slot .formkit-form [data-style="clean"]{padding:0!important}
+  .slot .formkit-header:empty,.slot .formkit-subheader:empty,.slot .formkit-guarantee:empty,.slot .formkit-content:empty{display:none!important;margin:0!important;padding:0!important}
+  .slot .formkit-form>div:first-child,.slot .formkit-form [data-style="clean"]>*:first-child{margin-top:0!important}
+  @media(max-width:639px){.slot{margin-top:24px}.slot.bottom{margin-top:16px}}
+  @media(min-width:640px){main{padding:0 32px 40px}.hero{margin-top:32px;padding:28px 32px}section{margin-top:40px}.dark{padding:40px 32px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <h1 class="display">Supercharged LinkedIn for busy experts and creators</h1>
+    <p class="sub">Growing on LinkedIn and getting clients is hard. We make it a whole lot easier using everyday AI tools.</p>
+    <div class="slot" data-kit-slot></div>
+  </div>
+
+  <section>
+    <p class="display big">Dear creator, dear expert, we get it. Growing on LinkedIn and getting clients is freaking hard.</p>
+    <p class="body">You're probably worried about what to post, where your next post idea will come from, and where your next client or customer will come from.</p>
+    <p class="body">And to top it all off, you're being pulled in different directions while your hair goes fifty shades of grey from all the uncertainty.</p>
+    <div class="quotes">
+      <p>Should I comment more?</p>
+      <p>Should I run some ads?</p>
+      <p>Nobody responds to my DMs.</p>
+      <p>I'm not consistent because I have no time.</p>
+    </div>
+  </section>
+
+  <section class="dark">
+    <p class="display big">You don't have to worry about all that anymore because here at InfoDrawer, we design practical workflows and systems that take work off your plate, so you can show up on LinkedIn and still have a life.</p>
+  </section>
+
+  <section class="cta">
+    <p class="body" style="margin-top:0">Enter your email to get first access to our LinkedIn growth and client system, plus a month of free access to the InfoDrawer library when it launches.</p>
+    <div class="slot bottom" data-kit-slot></div>
+  </section>
+
+  <footer>
+    <p>Our job at InfoDrawer is designing and developing a library of practical workflows and systems that take work off the plates of busy experts and creators using everyday AI tools.</p>
+  </footer>
+</main>
+
+<script>
+  // Kit's embed inserts the form where its <script> tag sits, so one tag goes into each slot.
+  document.querySelectorAll('[data-kit-slot]').forEach(function (slot) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.setAttribute('data-uid', 'b2c0dc5464');
+    s.src = 'https://infodrawer.kit.com/b2c0dc5464/index.js';
+    slot.appendChild(s);
+  });
+</script>
+</body>
+</html>
